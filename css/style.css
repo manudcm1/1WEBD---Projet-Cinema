@@ -278,6 +278,15 @@ footer {
     .movinfo p {
         font-size: 12px;
     }
+
+    .searchinpt {
+        font-size: 15px;
+        padding: 13px 14px;
+    }
+
+    .searchresults {
+        padding-bottom: 40px;
+    }
 }
 
 /* Pour les tablettes */
@@ -325,4 +334,50 @@ footer {
 section .container {
     padding-top: 60px;
     padding-bottom: 60px;
+}
+
+/*============PAGE RECHERCHE=============*/
+
+.searchbar {
+    width: 100%;
+    max-width: 650px;
+}
+
+.searchinpt {
+    width: 100%;
+    padding: 15px 18px;
+    font: inherit;
+    font-size: 17px;
+    color: var(--textlightcol);
+    background: var(--primacol);
+    border: 2px solid var(--bordercol);
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.searchinpt:focus {
+    border-color: var(--seccol);
+    box-shadow: 0 0 0 3px rgba(57, 14, 126, 0.35);
+}
+
+.searchresults {
+    padding-top: 20px;
+    padding-bottom: 60px;
+}
+
+.statussearch {
+    color: var(--surfacecol);
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.searchresults .button {
+    display: block;
+    margin: 35px auto 0;
+}
+
+.searchresults .button[hidden] {
+    display: none;
 }
