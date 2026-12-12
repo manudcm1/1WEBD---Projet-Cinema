@@ -200,7 +200,7 @@ footer {
 
 /*=========PARTIE ADAPTATIVE ECRAN==========*/
 /* Pour les tel */
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 480px) {
     .container, .headcontain {
         width: 92%;
     }
@@ -261,16 +261,37 @@ footer {
         padding-top: 40px;
         padding-bottom: 40px;
     }
+
+    .movgrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .movinfo {
+        padding: 10px;
+    }
+
+    .movinfo h3 {
+        font-size: 14px;
+    }
+
+    .movinfo p {
+        font-size: 12px;
+    }
 }
 
 /* Pour les tablettes */
-@media screen and (max-width: 900px) {
+@media screen and (min-width: 481px) and ( max-width: 900px) {
     .headcontain {
         gap: 15px;
     }
 
     nav {
         gap: 17px;
+    }
+
+    .movgrid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 }
 
