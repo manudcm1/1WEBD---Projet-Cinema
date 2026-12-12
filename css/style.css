@@ -127,7 +127,7 @@ button {
 }
 
 .loadingmess {
-    color: var(--text-muted);
+    color: var(--surfacecol);
     grid-column: 1 / -1; 
     padding-top: 20px;
     padding-bottom: 20px;
@@ -202,6 +202,176 @@ footer {
 .footcontain p {
     color: var(--textlightcol);
     font-size: 12px;
+}
+
+/*============PAGE D'ACCUEIL=============*/
+
+.discov {
+    min-height: 380px;
+    display: flex;
+    align-items: center;
+}
+
+.discovcont {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.discov h1 {
+    font-size: clamp(35px, 5vw, 58px);
+    line-height: 1.15;
+    max-width: 650px;
+    margin: 19px 0;
+}
+
+.discov p {
+    color: var(--textcol);
+    max-width: 560px;
+    margin-bottom: 25px;
+    font-size: 17px;
+}
+
+section .container {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+/*============PAGE RECHERCHE=============*/
+
+.searchbar {
+    width: 100%;
+    max-width: 650px;
+}
+
+.searchinpt {
+    width: 100%;
+    padding: 15px 18px;
+    font: inherit;
+    font-size: 17px;
+    color: var(--textlightcol);
+    background: var(--primacol);
+    border: 2px solid var(--bordercol);
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.searchinpt:focus {
+    border-color: var(--seccol);
+    box-shadow: 0 0 0 3px rgba(57, 14, 126, 0.35);
+}
+
+.searchresults {
+    padding-top: 20px;
+    padding-bottom: 60px;
+}
+
+.statussearch {
+    color: var(--surfacecol);
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.searchresults .button {
+    display: block;
+    margin: 35px auto 0;
+}
+
+.searchresults .button[hidden] {
+    display: none;
+}
+
+/*============PAGE MOVIE=============*/
+.moviepage {
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+
+.moviedetails {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.movieposter img, .movieposter .noposter {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.movieinfo h1 {
+    font-size: clamp(28px, 4vw, 42px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.moviemeta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.moviemeta span {
+    background: var(--seccol);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.movierating {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    margin-bottom: 25px;
+    color: var(--surfacecol);
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.moviesection {
+    margin-bottom: 30px;
+}
+
+.movieinfo p {
+    line-height: 1.6;
+}
+
+.movieinfo h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.moviecred {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.moviecred p {
+    color: var(--surfacecol);
+}
+
+.noposter {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    background: #3a3a4a;
+    color: #b8b8d0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.movlink {
+    color: var(--textlightcol);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.movlink:hover {
+    text-decoration: underline;
 }
 
 /*=========PARTIE ADAPTATIVE ECRAN==========*/
@@ -293,6 +463,23 @@ footer {
     .searchresults {
         padding-bottom: 40px;
     }
+
+    .moviedetails {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .movieposter {
+        max-width: 260px;
+    }
+
+    .moviecred {
+        grid-template-columns: 1fr;
+    }
+
+    .movieinfo h1 {
+        font-size: 26px;
+    }
 }
 
 /* Pour les tablettes */
@@ -308,82 +495,13 @@ footer {
     .movgrid {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
-}
 
-/*============PAGE D'ACCUEIL=============*/
+    .moviedetails {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
 
-.discov {
-    min-height: 380px;
-    display: flex;
-    align-items: center;
-}
-
-.discovcont {
-    padding-top: 60px;
-    padding-bottom: 60px;
-}
-
-.discov h1 {
-    font-size: clamp(35px, 5vw, 58px);
-    line-height: 1.15;
-    max-width: 650px;
-    margin: 19px 0;
-}
-
-.discov p {
-    color: var(--textcol);
-    max-width: 560px;
-    margin-bottom: 25px;
-    font-size: 17px;
-}
-
-section .container {
-    padding-top: 60px;
-    padding-bottom: 60px;
-}
-
-/*============PAGE RECHERCHE=============*/
-
-.searchbar {
-    width: 100%;
-    max-width: 650px;
-}
-
-.searchinpt {
-    width: 100%;
-    padding: 15px 18px;
-    font: inherit;
-    font-size: 17px;
-    color: var(--textlightcol);
-    background: var(--primacol);
-    border: 2px solid var(--bordercol);
-    border-radius: 8px;
-    outline: none;
-    transition: border-color 0.3s, box-shadow 0.3s;
-}
-
-.searchinpt:focus {
-    border-color: var(--seccol);
-    box-shadow: 0 0 0 3px rgba(57, 14, 126, 0.35);
-}
-
-.searchresults {
-    padding-top: 20px;
-    padding-bottom: 60px;
-}
-
-.statussearch {
-    color: var(--surfacecol);
-    font-size: 15px;
-    line-height: 1.5;
-    margin-bottom: 25px;
-}
-
-.searchresults .button {
-    display: block;
-    margin: 35px auto 0;
-}
-
-.searchresults .button[hidden] {
-    display: none;
+    .movieposter {
+        max-width: 260px;
+    }
 }
