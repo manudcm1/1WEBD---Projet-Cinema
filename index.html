@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movea | Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="images/littlelogo.png" />
+    <script type="module" src="js/pages/index.js"></script>
+</head>
+<body>
+    <header>
+        <div class="headcontain">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Logo Movea">
+            </a>
+            <nav>
+                <a href="index.html">Accueil</a>
+                <a href="search.html">Rechercher un film</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="discov">
+            <div class="container discovcont">
+                <h1>L'expérience se vit avec vous.</h1>
+                <p>
+                    Découvrez dès maintenant les films tendances,
+                    l'histoire qu'ils racontent et trouvez peut-être votre prochain coup de coeur à venir voir.
+                </p>
+                <a href="search.html" class="button">Découvrez les films</a>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="secthead">
+                <h2>Films en vogue:</h2>
+            </div>
+            <div id="voguemov" class="movgrid">
+                <p class="loadingmess" id="loadvogue">Chargement des films...</p>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="secthead">
+                <h2>Un retour en 2024:</h2>
+            </div>
+            <div id="mov2024" class="movgrid">
+                <p class="loadingmess" id="load2024">Chargement des films...</p>
+            </div>
+            <button id="loadmore" class="button">Charger plus..</button>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footcontain">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Logo Movea">
+            </a>
+            <p>© 2026 Movea - Tous droits réservés</p>
+        </div>
+    </footer>
+</body>
+</html>
